@@ -1,0 +1,11 @@
+# 本机私有词表、令牌、导出物、个人名单：都不进公开仓库
+tools/private-patterns.local.txt
+.env
+exports/
+reviews/
+state.json
+tools/collectors/feishu/feishu_sources.json
+tools/collectors/feishu/feishu_wiki_spaces.json
+__pycache__/
+*.pyc
+.DS_Store

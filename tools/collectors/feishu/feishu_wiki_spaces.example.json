@@ -1,0 +1,18 @@
+{
+ "profile": "default",
+ "host": "https://your-tenant.feishu.cn",
+ "spaces": [
+  {
+   "id": "7xxxxxxxxxxxxxxxxx1",
+   "name": "我的知识库",
+   "content": true,
+   "note": "个人的，正文一起收"
+  },
+  {
+   "id": "7xxxxxxxxxxxxxxxxx2",
+   "name": "公司知识库",
+   "content": false,
+   "note": "公司的，只收目录和链接"
+  }
+ ]
+}

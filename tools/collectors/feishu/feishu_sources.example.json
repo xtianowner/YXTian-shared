@@ -1,0 +1,19 @@
+{
+ "_说明": "只列你确认过的聊天；没列的一律不读、不导。profile 是 lark-cli 的登录名，chat_id 用 lark-cli im +chat-list 查。",
+ "chats": [
+  {
+   "name": "项目群示例",
+   "chat_id": "oc_xxxxxxxxxxxxxxxx",
+   "profile": "default",
+   "account": "我的飞书",
+   "kind": "群聊"
+  },
+  {
+   "name": "和某人的私聊",
+   "chat_id": "oc_yyyyyyyyyyyyyyyy",
+   "profile": "default",
+   "account": "我的飞书",
+   "kind": "私聊"
+  }
+ ]
+}
