@@ -1,10 +1,10 @@
 ---
 managed_by: llm-wiki-ytplus
-requires_skill: 0.1.12
+requires_skill: 0.1.13
 language: zh
 agent_start_pages: [concepts/维护约定.md]
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 本库规则

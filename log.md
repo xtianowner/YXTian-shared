@@ -14,3 +14,8 @@
 
 ## [2026-12-07] update | 名言页补出处
 - [[sayings-and-origins]]：「让 AI 知道你的一切就比你强」补上最接近的两处出处：赫拉利《未来简史》（2016）、奥尔特曼红杉 AI Ascent（2025）
+
+## [2026-12-07] update | 和 llm-wiki-ytplus 双向绑定
+- README 顶部写明姊妹仓；`requires_skill` 跟上 0.1.13
+- `.github/workflows/check.yml`：每次改动、每个 PR、每周一，用 llm-wiki-ytplus 最新发布版体检 + 隐私扫描
+- 那边发版前也会用新版体检本仓，过不了不发

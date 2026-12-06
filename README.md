@@ -1,5 +1,10 @@
 # YXTian-shared
 
+[![check](https://github.com/xtianowner/YXTian-shared/actions/workflows/check.yml/badge.svg)](https://github.com/xtianowner/YXTian-shared/actions/workflows/check.yml)
+[![llm-wiki-ytplus](https://img.shields.io/github/v/release/xtianowner/llm-wiki-ytplus?label=llm-wiki-ytplus)](https://github.com/xtianowner/llm-wiki-ytplus)
+
+> **姊妹仓：[llm-wiki-ytplus](https://github.com/xtianowner/llm-wiki-ytplus)**——搭知识库的方法（skill）。那边是方法，这边是用这套方法长期跑下来的样子和能拿走的内容。本仓每次改动都用那边的最新版自动体检。
+
 筱天 XTian 公开分享的东西，需要就直接拿走用：
 
 - **读书**：一本书读完蒸馏出的要点，和书里真能用的观点
