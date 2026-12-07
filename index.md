@@ -5,6 +5,7 @@
 ## 档案 <!-- section: entities -->
 
 ## 知识 <!-- section: concepts -->
+- [[agent-calendar]] — 让 agent 管日历：有事就记、每天看今天、倒推截止日前还差什么
 - [[ai-usage-principles]] — 用好 AI 的要点：交代任务、划边界、核原文、人来验收，选工具的取舍
 - [[daily-review]] — 每日回顾：把一天的录音、聊天、对 agent 说的话整理进知识库
 - [[douyin-open-cli]] — 抖音官方命令行：拿出自己视频的文字稿当原始材料

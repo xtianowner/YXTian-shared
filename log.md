@@ -19,3 +19,6 @@
 - README 顶部写明姊妹仓；`requires_skill` 跟上 0.1.13
 - `.github/workflows/check.yml`：每次改动、每个 PR、每周一，用 llm-wiki-ytplus 最新发布版体检 + 隐私扫描
 - 那边发版前也会用新版体检本仓，过不了不发
+
+## [2026-12-07] create | 日历接给 agent
+- [[agent-calendar]]：Google 官方 Calendar MCP 怎么接、三个常用场景（记事、看今天、倒推截止日前的待办）、踩过的坑；来源筱天自用实践
