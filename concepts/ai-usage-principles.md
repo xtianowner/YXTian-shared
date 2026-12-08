@@ -51,4 +51,5 @@ tested: 实测 2026-12-01
 
 - [[multi-model-collaboration]]
 - [[pptx-wps-layout-drift]]：让 AI 生成 PPT 时的排版坑
+- [[code-animation-explainer]]：让 AI 做科普动画，用代码画画面比让视频模型生成更好控制
 - [[daily-review]]
