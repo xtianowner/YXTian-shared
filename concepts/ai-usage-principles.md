@@ -2,7 +2,7 @@
 title: 用好 AI 的要点
 type: concept
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [lesson, method]
 sources: [筱天自用实践与培训讨论 2026-11 至 2026-12]
 tested: 实测 2026-12-01
@@ -53,3 +53,4 @@ tested: 实测 2026-12-01
 - [[pptx-wps-layout-drift]]：让 AI 生成 PPT 时的排版坑
 - [[code-animation-explainer]]：让 AI 做科普动画，用代码画画面比让视频模型生成更好控制
 - [[daily-review]]
+- [[poteto-three-prompts-202612]]：土豆姐最火的三条提示词帖，目标往高说、缺词先学词、同一个错变成检查

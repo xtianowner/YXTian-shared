@@ -22,3 +22,4 @@
 ## 问答 <!-- section: queries -->
 
 ## 资料摘要 <!-- section: sources -->
+- [[poteto-three-prompts-202612]] — 土豆姐（Lauren Tan）最火的三条提示词帖：带点妄想、学新词、写给 AI 的文字是负债；原文、出处、截至 2026-12-08 的浏览量
